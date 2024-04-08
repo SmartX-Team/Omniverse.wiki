@@ -14,9 +14,9 @@ prim = stage.GetPrimAtPath(obj_name)
 
 # 현재 위치 조회
 translate_attr = prim.GetAttribute("xformOp:translate")
-translate_value = translate_attr.Get()
+translation_value = translate_attr.Get()
 
-print(f"transtation: {translate_value }")
+print(f"translation: {translation_value }")
 
 # 회전 속성 조회
 rotation_attr = prim.GetAttribute('xformOp:rotateXYZ')
@@ -49,12 +49,12 @@ stage = get_context().get_stage()
 
 prim = stage.GetPrimAtPath(obj_name)
 
-POSITION = Gf.Vec3d(100.0,50.0,0)
+TRANSLATION = Gf.Vec3d(100.0,50.0,0)
 ROTATION = Gf.Vec3d(0,180.0,0)
 SCALE = Gf.Vec3d(2.0,2.0,2.0)
 
 # pirm 위치 변경
-prim.GetAttribute("xformOp:translate").Set(Gf.Vec3d(POSITION), 0)
+prim.GetAttribute("xformOp:translate").Set(Gf.Vec3d(TRANSLATION), 0)
 
 # pirm 회전 
 rotation_attr = prim.GetAttribute('xformOp:rotateXYZ').Set(Gf.Vec3d(ROTATION), 0)
