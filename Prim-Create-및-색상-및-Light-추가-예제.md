@@ -40,3 +40,32 @@ for i in range(1, 11):
 ![image](https://github.com/SmartX-Team/Omniverse/assets/30370933/ee8344ec-c824-4faa-9ad7-97b694e174a8)
 
 MobileX Station들 위에 빛이 나는 원형 구체가 생성됨을 확인할 수 있다.
+
+
+
+## Station 들 색상 변경할때 예시
+
+```
+from pxr import Usd, UsdGeom, UsdShade, Sdf
+from omni.usd import get_context
+
+stage = get_context().get_stage()
+
+# Define the path to the new material
+new_material_path = "/World/Looks/station_white"
+new_material_prim = stage.GetPrimAtPath(new_material_path)
+if not new_material_prim:
+    print(f"Material does not exist at: {new_material_path}")
+else:
+    for i in range(1, 21):
+        prim_path = f"/World/NUC12_{i:02}/Geometry/cart_12"
+        prim = stage.GetPrimAtPath(prim_path)
+        
+        if prim:
+            material_binding_api = UsdShade.MaterialBindingAPI(prim)
+            material_binding_api.Bind(UsdShade.Material(stage.GetPrimAtPath(new_material_path)))
+            print(f"Changed material of {prim_path} to {new_material_path}")
+        else:
+            print(f"Prim does not exist at: {prim_path}")
+
+```
