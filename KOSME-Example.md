@@ -1,1 +1,48 @@
-tt
+## 원격 접속 클라이언트
+
+10.32.74.69:8111/streaming/webrtc-client
+
+10.32.174.125:8111/streaming/webrtc-client
+
+10.32.33.107:8111/streaming/webrtc-client
+
+10.32.174.153:8111/streaming/webrtc-client
+
+
+
+### 파이썬 스크립트 주의사항 - 비동기 프로그래밍 권장
+
+
+Omniverse는 대부분의 GUI 애플리케이션처럼 이벤트 기반 아키텍처를 사용한다. 메인 스레드에서 실행되는 이벤트 루프에서 사용자 입력, 렌더링 업데이트, 스크립트 실행 등의 작업을 순차적으로 처리하기에, 스크립트 파일에 조건문 없는 while 문등을 사용하면 애플리케이션 업데이트가 중단됨
+
+
+
+
+### Script Editor
+
+상단 툴바 Window -> Script Editor 
+
+
+![image](https://github.com/user-attachments/assets/00b76568-ec6a-4327-ba73-58153890089f)
+
+Omniverse 내에서 별도의 IDE나 환경 설정 없이 Omniverse 애플리케이션 내에서 직접 파이썬 코드를 즉시 실행하고 결과를 확인할 수 있음
+
+
+
+
+
+### Extension
+
+Omniverse Extension은 Omniverse 플랫폼의 기능을 확장하거나 사용자 정의하는 모듈식 소프트웨어 컴포넌트입니다. 이는 Python으로 작성된 플러그인 또는 애드온으로 생각할 수 있습니다.
+
+![image](https://github.com/user-attachments/assets/efc67df1-4c11-4285-9722-6851682310cd)
+
+
+Extension의 주요 특징:
+
+모듈성:
+독립적으로 개발, 배포, 활성화 및 비활성화할 수 있습니다.
+기능 확장:
+Omniverse의 기본 기능을 확장하거나 새로운 기능을 추가할 수 있습니다.
+재사용성:
+여러 Omniverse 앱이나 프로젝트에서 재사용할 수 있습니다.
