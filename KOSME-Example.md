@@ -46,3 +46,7 @@ Extension의 주요 특징:
 Omniverse의 기본 기능을 확장하거나 새로운 기능을 추가할 수 있습니다.
 재사용성:
 여러 Omniverse 앱이나 프로젝트에서 재사용할 수 있습니다.
+
+### https://docs.omniverse.nvidia.com/kit/docs/omni.ui/latest/Overview.html
+
+Omniverse UI 프레임워크는 Kit 확장(extension)에서 아름답고 유연한 그래픽 사용자 인터페이스를 만들기 위한 UI 툴킷입니다. 이 프레임워크는 기본 UI 요소들의 목록과 레이아웃 시스템을 제공하여 사용자가 시각적으로 풍부한 사용자 인터페이스를 만들 수 있게 합니다. 위젯은 주로 기본 도형, 이미지 또는 텍스트의 조합입니다. 이들은 사용자 입력을 받고, 콜백을 트리거하며, 데이터 모델을 생성하는 대화형 및 동적 사용자 인터페이스를 위한 디딤돌로 제공됩니다. 위젯은 데이터와 표시 로직의 분리를 강조하는 Model-Delegate-View (MDV) 패턴을 따릅니다. 사용자는 이 문서에서 각 UI 요소에 대한 모든 omni::ui 속성과 API를 C++과 Python 모두에서 찾을 수 있습니다.
