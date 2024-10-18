@@ -37,6 +37,9 @@ file_path = "<my_path>/first_stage.usda"
 # Create a stage at the given `file_path`:
 stage: Usd.Stage = Usd.Stage.CreateNew(file_path)
 print(stage.ExportToString())
+
+stage.Save()
+
 ```
 이렇게 스크립트를 수행하여 지정된 <my_path>에 usda파일이 생성되게 됩니다. usda는 usd 데이터를 담은 파일로 유저가 보다 읽기 쉬운형태의 데이터를 저장하고 있는 파일입니다. 이는 수행속도가 느리기 때문에 실제로 제품전 개발단계에서 주로 활용됩니다.
 파일은 .usd, .usda, .usdc, .usdz와 같은 종류가 있습니다.
