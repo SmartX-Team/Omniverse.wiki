@@ -27,7 +27,7 @@ print(f"Prim created at {prim_path}")
 [실행 결과]
 
 
-### Prim Create
+### Prim Attribute 수정
 ```
 import omni.usd
 from pxr import Usd, UsdGeom, Gf
