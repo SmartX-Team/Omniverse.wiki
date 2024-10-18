@@ -62,8 +62,10 @@ Asset 형태로 기존 정의된 파이썬 코드를 prim 단위로 직접 삽�
 
 
 ![image](https://github.com/user-attachments/assets/af71e421-c2b8-42b0-840b-8f1699f4c445)
-[스크립트 Add]
+
+[스크립트 Add 하는 방법]
 
 
 ![image](https://github.com/user-attachments/assets/4fbc761c-6259-4597-9435-e718e9948622)
-[파이썬 스크립트 첨부]
+
+이후 Prim 의 Property 에 Python Scripting ; Add Asset 버튼이 추가된다.
