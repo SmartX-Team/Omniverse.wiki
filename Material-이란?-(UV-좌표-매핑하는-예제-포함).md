@@ -32,13 +32,11 @@ OmniPBR 주요 속성 예시
 
 https://docs.omniverse.nvidia.com/materials-and-rendering/latest/materials.html
 
-
-
 #### Material 과 Texture 차이
 
 Material은 물체의 전체적인 외관을 정의하는 고수준 속성 모음이며, Texture는 그 속성 중 일부를 시각적으로 표현하는 이미지 데이터이다. (하나의 Material은 여러 Texture를 포함할 수 있다.)
 
-Texture 을 Prim 이나 Mesh 에 적용하기 위해서는 UV 좌표를 사전에 정의해야한다.
+Texture 을 Prim 이나 Mesh 에 적용하기 위해서는 사전에 UV 좌표가 정의되어야한다.
 
 UV 좌표는 각 메쉬(vertex)에 대해 정의된 (U, V) 값으로, 텍스처 이미지에서의 위치를 나타낸다. (U는 수평 축, V는 수직 축을 의미)
 
